@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Quantum Hybrid Autoencoders for Bot-IoT and ABIDE"
+authors:
+  - family-names: "Utsav"
+date-released: "2026-07-16"
+version: "0.1.0"
+license: "MIT"

@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+requests
+jupyterlab
+notebook
+torch
+torch-geometric
+qiskit
+qiskit-machine-learning
+qiskit-algorithms
+pennylane
+pennylane-qiskit

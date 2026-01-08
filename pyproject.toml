@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-hybrid-autoencoders"
+version = "0.1.0"
+description = "Hybrid quantum autoencoder and graph neural network experiments for Bot-IoT and ABIDE fMRI analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Utsav" }
+]
+keywords = [
+  "quantum-machine-learning",
+  "autoencoder",
+  "graph-neural-network",
+  "bot-iot",
+  "abide",
+  "fmri"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "seaborn",
+  "tqdm"
+]
+
+[project.optional-dependencies]
+quantum = [
+  "qiskit",
+  "qiskit-machine-learning",
+  "qiskit-algorithms",
+  "pennylane",
+  "pennylane-qiskit"
+]
+torch = [
+  "torch",
+  "torch-geometric"
+]
+dev = [
+  "jupyterlab",
+  "pytest",
+  "ruff"
+]
+
+[project.scripts]
+qhae = "quantum_hybrid_autoencoders.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

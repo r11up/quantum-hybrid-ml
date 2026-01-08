@@ -1,0 +1,24 @@
+name: quantum-hybrid-autoencoders
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - tqdm
+  - requests
+  - jupyterlab
+  - pip:
+      - torch
+      - torch-geometric
+      - qiskit
+      - qiskit-machine-learning
+      - qiskit-algorithms
+      - pennylane
+      - pennylane-qiskit
+      - -e .
